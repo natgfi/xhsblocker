@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EdgeBlocker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF2B2B2B</item>
+        <item name="colorAccent">#FFD23F3F</item>
+        <item name="android:statusBarColor">#FFF7F7F7</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

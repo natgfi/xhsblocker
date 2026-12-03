@@ -1,0 +1,2 @@
+rootProject.name = "EdgeBlocker"
+include ':app'

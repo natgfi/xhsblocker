@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">右滑屏蔽</string>
+    <string name="acc_label">右滑屏蔽·应用监视</string>
+    <string name="acc_desc">仅用于判断当前是否处于你指定的应用内，从而在进入时贴上屏幕边缘遮罩、退出时自动移除。不读取任何屏幕内容、不模拟点击、不收集任何数据。</string>
+</resources>
